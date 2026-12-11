@@ -1,0 +1,11 @@
+# Live demo output. Never commit a token, public URL, scope id, or secret.
+.env
+.env.*
+credentials.env
+prompt-b.txt
+*.sqlite
+*.sqlite3
+*.db
+*.log
+__pycache__/
+*.pyc
